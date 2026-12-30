@@ -1,0 +1,108 @@
+{
+  "name": "装修六大通用JSON模板示例",
+  "fps": 30,
+  "total": 630,
+  "captionMode": "srt",
+  "titles": [
+    { "kind": "punch-pill", "start": 0, "end": 180, "text": "水电选材避坑指南" },
+    { "kind": "punch-pill", "start": 180, "end": 540, "text": "风格预算与验收清单" }
+  ],
+  "cards": [
+    {
+      "art": "红黑对比",
+      "term": "地砖选色",
+      "note": "柔光微水泥最耐看",
+      "short": "柔光胜亮面",
+      "start": 0,
+      "end": 90,
+      "revealAt": 20,
+      "bad": { "tag": "避坑", "title": "冷灰亮面大砖", "sub": "反光像大堂 · 冰冷显脏" },
+      "good": { "tag": "推荐", "title": "暖灰柔光微水泥", "sub": "温润不刺眼 · 脚印不明显" }
+    },
+    {
+      "art": "尺寸标尺",
+      "term": "餐边插座",
+      "note": "距台面25cm最顺手",
+      "short": "台面+25cm",
+      "start": 90,
+      "end": 180,
+      "orientation": "v",
+      "items": [
+        { "label": "台面高度", "value": "85cm", "at": 0 },
+        { "label": "插座底边", "value": "110cm", "at": 16, "accent": true },
+        { "label": "吊柜底边", "value": "155cm", "at": 32 }
+      ]
+    },
+    {
+      "art": "空间点位",
+      "term": "厨房必留",
+      "note": "水槽下预留3个位",
+      "short": "冰箱/水槽下",
+      "start": 180,
+      "end": 270,
+      "room": "厨房平面",
+      "pins": [
+        { "x": 14, "y": 26, "label": "冰箱专线", "at": 0 },
+        { "x": 86, "y": 26, "label": "洗碗机", "at": 16, "accent": true },
+        { "x": 86, "y": 76, "label": "净水器", "at": 32, "accent": true }
+      ]
+    },
+    {
+      "art": "时间轴",
+      "term": "风格演变",
+      "note": "从堆砌回归居住感",
+      "short": "20年审美变迁",
+      "start": 270,
+      "end": 360,
+      "nodes": [
+        { "tag": "2005", "label": "花开富贵", "at": 0 },
+        { "tag": "2012", "label": "欧式奢华", "at": 14 },
+        { "tag": "2022", "label": "奶油原木", "at": 28 },
+        { "tag": "2025", "label": "中古实木", "at": 42, "accent": true }
+      ]
+    },
+    {
+      "art": "预算拆解",
+      "term": "预算分配",
+      "note": "人工水电千万别省",
+      "short": "15万硬装占比",
+      "start": 360,
+      "end": 450,
+      "unit": "%",
+      "bars": [
+        { "label": "全屋定制", "value": 35, "text": "5.2万", "at": 0, "accent": true },
+        { "label": "水电泥瓦", "value": 28, "text": "4.2万", "at": 12 },
+        { "label": "地砖木门", "value": 22, "text": "3.3万", "at": 24 },
+        { "label": "卫浴灯具", "value": 15, "text": "2.3万", "at": 36 }
+      ]
+    },
+    {
+      "art": "速查清单",
+      "term": "水电验收",
+      "note": "4项拍照留底再封槽",
+      "short": "3要1不要",
+      "start": 450,
+      "end": 540,
+      "items": [
+        { "text": "强弱电交叉包锡箔纸", "ok": true, "at": 0 },
+        { "text": "冷热水管左热右冷15cm", "ok": true, "at": 14 },
+        { "text": "打压0.8MPa稳压30分", "ok": true, "at": 28 },
+        { "text": "严禁承重墙横槽超50cm", "ok": false, "at": 42 }
+      ]
+    }
+  ],
+  "captions": [
+    { "start": 0, "end": 90, "text": "地砖别选冷灰亮面，柔光微水泥最耐看", "key": "柔光微水泥" },
+    { "start": 90, "end": 180, "text": "餐边柜插座留到110厘米，用起来最顺手", "key": "110厘米" },
+    { "start": 180, "end": 270, "text": "厨房记住冰箱专线，水槽下留洗碗机净水器", "key": "冰箱专线" },
+    { "start": 270, "end": 360, "text": "二十年装修风格，从堆砌回归真实居住感", "key": "居住感" },
+    { "start": 360, "end": 450, "text": "十五万预算优先保定制和水电基础工程", "key": "十五万预算" },
+    { "start": 450, "end": 540, "text": "水电验收记住这三要一不要，拍照留底", "key": "三要一不要" }
+  ],
+  "recap": {
+    "start": 540,
+    "title": "装修避坑",
+    "tag": "速查卡",
+    "note": "截图收藏 · 六大高频干货一屏看懂"
+  }
+}
